@@ -6,6 +6,7 @@ const authors = defineCollection({
   name: 'authors',
   directory: 'content/authors',
   include: '*.json',
+  parser: 'json',
   schema: z.object({
     name: z.string(),
     title: z.string(),
