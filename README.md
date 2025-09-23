@@ -4,12 +4,12 @@ An example blog using [SvelteKit](https://kit.svelte.dev) and [`content-collecti
 
 ## Features
 
-- Simple code
 - Fast setup
+- Simple code
 - Type-safe schemas
 - Markdown (with remark and rehype)
-- Git PR workflow
-- GitHub Workflow for type checking schema
+- Git workflow for editing and reviewing
+- GitHub Action for type-checking schema
 
 ## License
 
