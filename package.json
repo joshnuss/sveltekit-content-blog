@@ -14,6 +14,10 @@
     "lint": "prettier --check . && eslint ."
   },
   "devDependencies": {
+    "@content-collections/cli": "^0.1.7",
+    "@content-collections/core": "^0.11.1",
+    "@content-collections/markdown": "^0.1.4",
+    "@content-collections/vite": "^0.2.7",
     "@eslint/compat": "^1.2.5",
     "@eslint/js": "^9.22.0",
     "@sveltejs/adapter-auto": "^6.0.0",
@@ -30,6 +34,7 @@
     "svelte-check": "^4.0.0",
     "typescript": "^5.0.0",
     "typescript-eslint": "^8.20.0",
-    "vite": "^7.0.4"
+    "vite": "^7.0.4",
+    "zod": "^4.1.11"
   }
 }
