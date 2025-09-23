@@ -1,21 +1,22 @@
 name: CI
-on:
-	- push
+
+on: push
 
 jobs:
-	validate:
-		runs-on: ubuntu-latest
-		steps:
-			- name: Setup pnpm
-				uses: pnpm/action-setup@v4
-				with:
-					version: 10
+  validate:
+    runs-on: ubuntu-latest
 
-			- name: Check out repository code
-				uses: actions/checkout@v4
+    steps:
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
 
-			- name: Install dependencies
-				run: pnpm install
+      - name: Check out repository code
+        uses: actions/checkout@v4
 
-			- name: Validate content
-				run: pnpm content-collections build
+      - name: Install dependencies
+        run: pnpm install
+
+      - name: Validate content
+        run: pnpm content-collections build
